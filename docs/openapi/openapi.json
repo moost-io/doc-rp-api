@@ -3780,6 +3780,9 @@
       "Customer": {
         "type": "object",
         "properties": {
+          "eventDuplicateCacheEnabled": {
+            "type": "boolean"
+          },
           "computedEventTypes": {
             "type": "array",
             "items": {
@@ -3855,9 +3858,6 @@
                 "ENERGY_CONSUMPTION_HOURLY"
               ]
             }
-          },
-          "eventDuplicateCacheEnabled": {
-            "type": "boolean"
           },
           "id": {
             "type": "string"
