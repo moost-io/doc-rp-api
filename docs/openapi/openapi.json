@@ -904,7 +904,7 @@
           "PublicAPI"
         ],
         "summary": "A building’s energy data with monthly readings",
-        "description": "Get energy related data of a building, aggregated on a monthly basis, for all months\nfrom <code>from</code> to <code>to</code> (both inclusive), sorted by month ascending.\nMonths without any data are omitted.\n<br/><br/>\nEach month contains:\n<ul>\n<li><code>month</code>: the month, formatted as <code>yyyy-MM</code>.</li>\n<li><code>energyGeneration</code>, <code>energyConsumption</code>, <code>energyExcess</code>,\n<code>gridEnergyConsumption</code>: the statistics of the respective energy type,\nomitted if no data is available for that type.</li>\n</ul>\nThe statistics of an energy type contain:\n<ul>\n<li><code>sum</code>: the total of the month.</li>\n<li><code>min</code>, <code>max</code>, <code>avg</code>: the lowest, highest and average daily value,\ncomputed over the days with a value only. Omitted if no day has a value.</li>\n<li><code>daysWithValues</code>: the number of days with a value.</li>\n<li><code>daysOfMonth</code>: the number of days covered by the stored daily values.\nIf <code>daysWithValues</code> is lower, the data of the month is incomplete.</li>\n</ul>\n<b>Unit:</b> all energy values are in kWh, unlike v1 which returns Wh.\n<br/>\n<b>Required subscription:</b> `Intelligence`\n\n\n**Required authority:** `hasAuthority('read:buildings')`",
+        "description": "Get energy related data of a building, aggregated on a monthly basis, for all months\nfrom <code>from</code> to <code>to</code> (both inclusive), sorted by month ascending.\nMonths without any data are omitted.\n<br/><br/>\nEach month contains:\n<ul>\n<li><code>month</code>: the month, formatted as <code>yyyy-MM</code>.</li>\n<li><code>energyGeneration</code>, <code>energyConsumption</code>, <code>energyExcess</code>,\n<code>gridEnergyConsumption</code>: the statistics of the respective energy type,\nomitted if no data is available for that type.</li>\n</ul>\nThe statistics of an energy type contain:\n<ul>\n<li><code>sum</code>: the total of the month.</li>\n<li><code>min</code>, <code>max</code>, <code>avg</code>: the lowest, highest and average daily value,\ncomputed over the days with a value only. Omitted if no day has a value.</li>\n<li><code>daysWithValues</code>: the number of days with a value.</li>\n<li><code>daysOfMonth</code>: the number of days covered by the stored daily values.\nIf <code>daysWithValues</code> is lower, the data of the month is incomplete.</li>\n</ul>\n<b>Note:</b> data of the current month is not available, because the energy data of a month\nis calculated during the first day of the following month.\n<br/>\n<b>Unit:</b> all energy values are in kWh, unlike v1 which returns Wh.\n<br/>\n<b>Required subscription:</b> `Intelligence`\n\n\n**Required authority:** `hasAuthority('read:buildings')`",
         "operationId": "getMonthlyEnergyStatisticsV2",
         "parameters": [
           {
@@ -1197,7 +1197,7 @@
           "PublicAPI"
         ],
         "summary": "A building’s energy data with daily readings",
-        "description": "Get energy related data of a building, aggregated on a daily basis, for all days\nfrom <code>from</code> to <code>to</code> (both inclusive), sorted by day ascending.\nDays of months without any data are omitted.\n<br/><br/>\nEach day contains:\n<ul>\n<li><code>day</code>: the day, formatted as <code>yyyy-MM-dd</code>.</li>\n<li><code>energyGeneration</code>, <code>energyConsumption</code>, <code>energyExcess</code>,\n<code>gridEnergyConsumption</code>: the value of the respective energy type on that day,\nomitted if no value is available.</li>\n</ul>\n<b>Unit:</b> all energy values are in kWh, unlike v1 which returns Wh.\n<br/>\n<b>Required subscription:</b> `Intelligence`\n\n\n**Required authority:** `hasAuthority('read:buildings')`",
+        "description": "Get energy related data of a building, aggregated on a daily basis, for all days\nfrom <code>from</code> to <code>to</code> (both inclusive), sorted by day ascending.\nDays of months without any data are omitted.\n<br/><br/>\nEach day contains:\n<ul>\n<li><code>day</code>: the day, formatted as <code>yyyy-MM-dd</code>.</li>\n<li><code>energyGeneration</code>, <code>energyConsumption</code>, <code>energyExcess</code>,\n<code>gridEnergyConsumption</code>: the value of the respective energy type on that day,\nomitted if no value is available.</li>\n</ul>\n<b>Note:</b> days of the current month are not available, because the energy data of a month\nis calculated during the first day of the following month.\n<br/>\n<b>Unit:</b> all energy values are in kWh, unlike v1 which returns Wh.\n<br/>\n<b>Required subscription:</b> `Intelligence`\n\n\n**Required authority:** `hasAuthority('read:buildings')`",
         "operationId": "getDailyEnergyStatisticsV2",
         "parameters": [
           {
@@ -3780,9 +3780,6 @@
       "Customer": {
         "type": "object",
         "properties": {
-          "eventDuplicateCacheEnabled": {
-            "type": "boolean"
-          },
           "computedEventTypes": {
             "type": "array",
             "items": {
@@ -3858,6 +3855,9 @@
                 "ENERGY_CONSUMPTION_HOURLY"
               ]
             }
+          },
+          "eventDuplicateCacheEnabled": {
+            "type": "boolean"
           },
           "id": {
             "type": "string"
