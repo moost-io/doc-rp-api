@@ -2961,9 +2961,6 @@
           "isEarlyAdopter": {
             "type": "boolean"
           },
-          "profile": {
-            "$ref": "#/components/schemas/Profile"
-          },
           "properties": {
             "type": "object",
             "additionalProperties": {
