@@ -2015,7 +2015,9 @@
                 "ENERGY_GENERATION_FORECAST_HOURLY",
                 "TEMPERATURE_FORECAST_1H",
                 "TEMPERATURE_FORECAST_24H",
-                "ENERGY_CONSUMPTION_HOURLY"
+                "ENERGY_CONSUMPTION_HOURLY",
+                "GHI_FORECAST_1H",
+                "GHI_FORECAST_24H"
               ]
             }
           },
@@ -2160,7 +2162,9 @@
               "ENERGY_GENERATION_FORECAST_HOURLY",
               "TEMPERATURE_FORECAST_1H",
               "TEMPERATURE_FORECAST_24H",
-              "ENERGY_CONSUMPTION_HOURLY"
+              "ENERGY_CONSUMPTION_HOURLY",
+              "GHI_FORECAST_1H",
+              "GHI_FORECAST_24H"
             ]
           },
           "expectedActionSourceType": {
@@ -2548,7 +2552,9 @@
               "ENERGY_GENERATION_FORECAST_HOURLY",
               "TEMPERATURE_FORECAST_1H",
               "TEMPERATURE_FORECAST_24H",
-              "ENERGY_CONSUMPTION_HOURLY"
+              "ENERGY_CONSUMPTION_HOURLY",
+              "GHI_FORECAST_1H",
+              "GHI_FORECAST_24H"
             ]
           },
           "source": {
@@ -3286,7 +3292,9 @@
               "ENERGY_GENERATION_FORECAST_HOURLY",
               "TEMPERATURE_FORECAST_1H",
               "TEMPERATURE_FORECAST_24H",
-              "ENERGY_CONSUMPTION_HOURLY"
+              "ENERGY_CONSUMPTION_HOURLY",
+              "GHI_FORECAST_1H",
+              "GHI_FORECAST_24H"
             ]
           },
           "source": {
@@ -3854,7 +3862,9 @@
                 "ENERGY_GENERATION_FORECAST_HOURLY",
                 "TEMPERATURE_FORECAST_1H",
                 "TEMPERATURE_FORECAST_24H",
-                "ENERGY_CONSUMPTION_HOURLY"
+                "ENERGY_CONSUMPTION_HOURLY",
+                "GHI_FORECAST_1H",
+                "GHI_FORECAST_24H"
               ]
             }
           },
@@ -4193,7 +4203,9 @@
               "ENERGY_GENERATION_FORECAST_HOURLY",
               "TEMPERATURE_FORECAST_1H",
               "TEMPERATURE_FORECAST_24H",
-              "ENERGY_CONSUMPTION_HOURLY"
+              "ENERGY_CONSUMPTION_HOURLY",
+              "GHI_FORECAST_1H",
+              "GHI_FORECAST_24H"
             ]
           },
           "source": {
