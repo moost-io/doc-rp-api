@@ -2908,7 +2908,7 @@
           },
           "zip": {
             "type": "string",
-            "pattern": "^[A-Z0-9 -]{3,10}$"
+            "pattern": "^[A-Z0-9][A-Z0-9 -]{1,8}[A-Z0-9]$"
           },
           "city": {
             "type": "string",
