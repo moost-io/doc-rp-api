@@ -2017,7 +2017,9 @@
                 "TEMPERATURE_FORECAST_24H",
                 "ENERGY_CONSUMPTION_HOURLY",
                 "GHI_FORECAST_1H",
-                "GHI_FORECAST_24H"
+                "GHI_FORECAST_24H",
+                "ENERGY_EXCESS_FORECAST_HOURLY",
+                "GRID_ENERGY_CONSUMPTION_FORECAST_HOURLY"
               ]
             }
           },
@@ -2164,7 +2166,9 @@
               "TEMPERATURE_FORECAST_24H",
               "ENERGY_CONSUMPTION_HOURLY",
               "GHI_FORECAST_1H",
-              "GHI_FORECAST_24H"
+              "GHI_FORECAST_24H",
+              "ENERGY_EXCESS_FORECAST_HOURLY",
+              "GRID_ENERGY_CONSUMPTION_FORECAST_HOURLY"
             ]
           },
           "expectedActionSourceType": {
@@ -2554,7 +2558,9 @@
               "TEMPERATURE_FORECAST_24H",
               "ENERGY_CONSUMPTION_HOURLY",
               "GHI_FORECAST_1H",
-              "GHI_FORECAST_24H"
+              "GHI_FORECAST_24H",
+              "ENERGY_EXCESS_FORECAST_HOURLY",
+              "GRID_ENERGY_CONSUMPTION_FORECAST_HOURLY"
             ]
           },
           "source": {
@@ -3294,7 +3300,9 @@
               "TEMPERATURE_FORECAST_24H",
               "ENERGY_CONSUMPTION_HOURLY",
               "GHI_FORECAST_1H",
-              "GHI_FORECAST_24H"
+              "GHI_FORECAST_24H",
+              "ENERGY_EXCESS_FORECAST_HOURLY",
+              "GRID_ENERGY_CONSUMPTION_FORECAST_HOURLY"
             ]
           },
           "source": {
@@ -3864,7 +3872,9 @@
                 "TEMPERATURE_FORECAST_24H",
                 "ENERGY_CONSUMPTION_HOURLY",
                 "GHI_FORECAST_1H",
-                "GHI_FORECAST_24H"
+                "GHI_FORECAST_24H",
+                "ENERGY_EXCESS_FORECAST_HOURLY",
+                "GRID_ENERGY_CONSUMPTION_FORECAST_HOURLY"
               ]
             }
           },
@@ -3961,10 +3971,10 @@
       "CustomerBillingSettings": {
         "type": "object",
         "properties": {
-          "billingEnabled": {
+          "tenantBasedBillingEnabled": {
             "type": "boolean"
           },
-          "tenantBasedBillingEnabled": {
+          "billingEnabled": {
             "type": "boolean"
           },
           "isBillingEnabled": {
@@ -4205,7 +4215,9 @@
               "TEMPERATURE_FORECAST_24H",
               "ENERGY_CONSUMPTION_HOURLY",
               "GHI_FORECAST_1H",
-              "GHI_FORECAST_24H"
+              "GHI_FORECAST_24H",
+              "ENERGY_EXCESS_FORECAST_HOURLY",
+              "GRID_ENERGY_CONSUMPTION_FORECAST_HOURLY"
             ]
           },
           "source": {
