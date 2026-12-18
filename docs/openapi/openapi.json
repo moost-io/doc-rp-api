@@ -3971,10 +3971,10 @@
       "CustomerBillingSettings": {
         "type": "object",
         "properties": {
-          "tenantBasedBillingEnabled": {
+          "billingEnabled": {
             "type": "boolean"
           },
-          "billingEnabled": {
+          "tenantBasedBillingEnabled": {
             "type": "boolean"
           },
           "isBillingEnabled": {
